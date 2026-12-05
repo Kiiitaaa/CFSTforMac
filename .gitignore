@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+
+# Xcode
+DerivedData/
+build/
+*.xcuserdata/
+xcuserdata/
+*.xcuserstate
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.xcarchive
+
+# Release artifacts & duplicate icon preview
+Release/
+*.dmg
+CFSTforMac/AppIcon_preview.png
+
+# Local-only development docs
+REQUIREMENTS.md
+DESIGN.md
+RETROSPECTIVE_v0.1.md
